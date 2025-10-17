@@ -2,7 +2,6 @@ import React, { useState } from 'react'
 import TopLay from '../../LayOut/TopLay'
 import { motion } from "framer-motion";
 import Booking from './BookLocation/Booking';
-import RangeSlider from '../../Range/RangeSlider';
 import Filter from './FilterSection/Filter';
 import TopCard from '../Home/TopSearch/TopCard/TopCard';
 import TopSearch from '../Home/TopSearch/TopSearch';
