@@ -1,0 +1,56 @@
+[ 
+    {
+    "id": 1,
+    "name": "Bus-1",
+    "from": "Location-0",
+    "to":"Location-1",
+    "departure":"6:00 AM",
+    "arrival":"12:30 PM",
+    "price":"Rs.1600",
+    "image": "https://th.bing.com/th/id/R.16e3e250cf5c9422b31d4c3a55c9f364?rik=sGHLlzWEcbK1KQ&riu=http%3a%2f%2froyalbuscharters.ca%2fpublic%2fimages%2ffleet%2fcoach-bus.jpg&ehk=rFHYxe2TykhNi5dd2Mqw%2bKALcwkLSmvwGMLXkPaiQvU%3d&risl=&pid=ImgRaw&r=0",
+    "description": "AC luxury bus with comfortable seating and onboard Wi-Fi.",
+    "numberOfSeats":36,
+    "availableDates":["2025-10-15","2025-10-16","2025-10-17","2025-10-18"]
+  },
+  {
+    "id": 2,
+    "name": "Bus-2",
+     "from": "Location-3",
+    "to":"Location-0",
+    "departure":"7:30 AM",
+    "arrival":"2:30 PM",
+    "price":"Rs.1650",
+     "numberOfSeats":60,
+    "image": "https://tse3.mm.bing.net/th/id/OIP.--JO6o-ZLbRj-D65gjCoAgHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Economical travel option with sleeper coaches and charging ports.",
+    "availableDates":["2025-10-15","2025-10-16","2025-10-17","2025-10-18"]
+  },
+  {
+    "id": 3,
+    "name": "Bus-20",
+     "from": "Location-3",
+    "to":"Location-2",
+    "departure":"8:40 AM",
+    "arrival":"3:30 PM",
+    "price":"Rs.1550",
+     "numberOfSeats":36,
+    "image": "https://th.bing.com/th/id/OIP.SVrssiASjfUcCjgFS01apwHaEc?w=307&h=184&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+    "description": "Premium service with reclining seats, snacks, and entertainment system.",
+    "availableDates":["2025-10-15","2025-10-16","2025-10-17","2025-10-18"]
+  },
+  {
+    "id": 4,
+    "name": "Bus-7",
+     "from": "Location-1",
+    "to":"Location-3",
+    "departure":"9:30 AM",
+    "arrival":"3:30 PM",
+    "price":"Rs.1650",
+     "numberOfSeats":46,
+    "image": "https://th.bing.com/th/id/OIP.YWz3qg71TNPxaWnUHEXdYwHaFE?w=249&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+    "description": "Affordable city-to-city travel with multiple boarding points.",
+    "availableDates":["2025-10-15","2025-10-16","2025-10-17","2025-10-18"]
+  }
+
+]
+
